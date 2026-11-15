@@ -21,17 +21,17 @@ df_pivot = df_filter.pivot_table(
     aggfunc="first"
 ).reset_index()
 
-print("Pivot后的所有列名：")
+print("All column names after pivoting:")
 print(df_pivot.columns.tolist())
 
 df_pivot.columns = ["StateName", "CountyName", "HousingInsecurity", "Depression"]
 df_clean = df_pivot.dropna()
 
-print(f"\n清洗后有效县记录数量：{len(df_clean)}")
+print(f"\nNumber of valid county records after cleaning: {len(df_clean)}")
 corr_val = df_clean["HousingInsecurity"].corr(df_clean["Depression"])
-print(f"住房不安全率 和 抑郁患病率 相关系数：{corr_val:.3f}")
+print(f"Correlation between Housing Insecurity and Depression Prevalence: {corr_val:.3f}")
 
-# ========== 图1：相关性热力图 ==========
+# ========== Figure 1: Correlation Heatmap ==========
 plt.figure(figsize=(6,5))
 corr_matrix = df_clean[["HousingInsecurity", "Depression"]].corr()
 sns.heatmap(corr_matrix, annot=True, cmap="RdYlBu_r", fmt=".2f")
@@ -40,7 +40,7 @@ plt.tight_layout()
 plt.savefig("visualizations/correlation_heatmap.png", dpi=300)
 plt.close()
 
-# ========== 图2：Top10州 抑郁患病率柱状图 ==========
+# ========== Figure 2: Top 10 States Bar Chart for Depression Prevalence ==========
 state_data = df_clean.groupby("StateName")["Depression"].mean().sort_values(ascending=False).head(10)
 plt.figure(figsize=(10,5))
 state_data.plot(kind="bar", color="#c84248")
@@ -52,4 +52,4 @@ plt.tight_layout()
 plt.savefig("visualizations/state_bar.png", dpi=300)
 plt.close()
 
-print("\n✅ 两张图成功保存至 visualizations 文件夹！")
+print("\n✅ Both figures successfully saved to the visualizations folder!")

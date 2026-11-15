@@ -14,5 +14,5 @@ Python (Pandas, NumPy, Matplotlib, Seaborn), Git & GitHub, Exploratory Data Anal
 
 This heatmap shows the pairwise correlation between housing insecurity and adult depression prevalence. The analysis returns a correlation coefficient of 0.02, meaning there is nearly no linear correlation between these two county‑level variables. Southern US states show higher average adult depression rates.
 
-Project repository link: https://github.com/ZhaiXiaoNan‑um/CISC7204‑MC648113‑2026GitHub/data‑science‑project
+Project repository link: https://github.com/ZhaiXiaoNan‑um/CISC7204‑MC648113‑2026GitHub/data‑science‑project/project01-practice09
 Project status: completed
