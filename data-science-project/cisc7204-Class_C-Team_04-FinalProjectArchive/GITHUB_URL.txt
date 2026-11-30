@@ -1,0 +1,8 @@
+PUBLIC GITHUB REPOSITORY
+https://github.com/YangYi-ming/cisc7204-Class_C-Team_04
+
+GIT CLONE URL
+https://github.com/YangYi-ming/cisc7204-Class_C-Team_04.git
+
+STATUS (2026-11-29): Repository exists and is public. GitHub reported no files at the time of verification.
+Before submitting, upload the extracted project files and confirm the complete project is visible without signing in.
