@@ -17,7 +17,7 @@ License: Public open health dataset, permitted for academic analysis.
 I used Python, pandas, numpy and scipy for data cleaning. The original EPA dataset is at block-group geographic resolution; records are aggregated to county-level mean walkability values before merging with the county-level CDC public-health dataset using 5-digit FIPS codes. Pearson correlation tests are then performed. Matplotlib and seaborn were used to generate a scatter plot with a linear fit trendline and a hexbin density plot to visualize the relationship and data distribution.
 
 ## Key Findings
-The average county walkability index is negatively correlated with the prevalence of frequent mental distress (Pearson r = -0.309, p = 1.15e-130). This indicates that higher walkability tends to correspond to lower rates of frequent mental distress. The scatter plot and density plot effectively illustrate this significant downward trend.
+The average county walkability index is negatively correlated with the prevalence of frequent mental distress (Pearson r = -0.425, p = 8.02e-130). This indicates that higher walkability tends to correspond to lower rates of frequent mental distress. The scatter plot and density plot effectively illustrate this significant downward trend.
 
 ## Limitations
 This analysis only describes the county-level sample used in this study. The observed correlation does not imply causation. Confounding variables such as household income and education level are not controlled for, so findings cannot be generalized to all populations.
@@ -34,4 +34,4 @@ This work originates from Assignment 1: individual preliminary project proposal 
 This topic was **not selected for the later group-based course assignment**. The codes and documents are archived here as my personal independent data-science practice project.
 
 ## conclusions
-The analysis reveals a statistically significant negative correlation between county walkability index and mental distress prevalence (Pearson r = -0.309, p < 0.001). Counties with higher walkability scores generally report a lower share of residents experiencing frequent mental distress.
+The analysis reveals a statistically significant negative correlation between county walkability index and mental distress prevalence (Pearson r = -0.425, p < 0.001). Counties with higher walkability scores generally report a lower share of residents experiencing frequent mental distress.
